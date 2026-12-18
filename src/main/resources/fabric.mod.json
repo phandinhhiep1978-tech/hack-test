@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "watching-addon",
+  "version": "${version}",
+  "name": "Watching Addon",
+  "description": "Meteor addon: WatchingYou (Elder Guardian visual), FlightLite, BoatFlyLite.",
+  "authors": [
+    "phandinhhiep1978-tech"
+  ],
+  "icon": "assets/template/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "com.example.addon.Addon"
+    ]
+  },
+  "custom": {
+    "meteor-client:color": "160,160,160"
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": "${mc_version}",
+    "meteor-client": "*"
+  }
+}
